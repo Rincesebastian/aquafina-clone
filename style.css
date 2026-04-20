@@ -1,0 +1,161 @@
+body {
+    margin: 0px;
+    overflow-x: hidden;
+}
+
+.navBar {
+    width: 100%;
+    display: flex;
+    height: 120px;
+    padding: 0px 0px 0px 270px;
+    background-color: #0047BA;
+}
+
+.navLogo {
+    height: 34px;
+    padding-top: 36px;
+}
+
+.navItems {
+    gap: 20px;
+    float: left;
+    display: flex;
+    color: #ffff;
+    line-height: 94px;
+    list-style-type: none;
+}
+
+.navItems li {
+    font-size: 17px;
+    font-weight: lighter;
+    font-family: sans-serif;
+}
+
+.navItems span {
+    margin-left: 10px;
+}
+
+.navIcons {
+    gap: 10px;
+    width: 27%;
+    opacity: 0.5;
+    display: flex;
+    color: #e0dddd;
+    font-size: 25px;
+    position: relative;
+    align-items: center;
+    justify-content: end;
+}
+
+.navIcons em,
+.fa-share-nodes {
+    opacity: 1;
+    color: #ffff;
+    font-size: 12px;
+    position: absolute;
+    margin: 6px 0px 0px -19px;
+}
+
+.bottleImage {
+    top: -15px;
+    left: 2.5em;
+    width: 47.5%;
+    height: 101%;
+    position: absolute;
+}
+
+.aquabanner {
+    left: 50em;
+    width: 40%;
+    display: flex;
+    bottom: 19.7rem;
+    position: absolute;
+}
+
+.homebtn {
+    top: 56%;
+    gap: 20px;
+    right: 15%;
+    display: flex;
+    position: absolute;
+}
+
+.homebtn button {
+    color: #024fca;
+    border-radius: 4px;
+    padding: 13px 49px;
+    border: 2px solid #0047BA;
+    background-color: transparent;
+}
+
+.homebtn button:hover {
+    border: none;
+    color: #ffff;
+    cursor: pointer;
+    background-color: #0047BA;
+}
+
+.footer-container {
+    display: flex;
+    padding: 10px 60px;
+    justify-content: space-between;
+}
+
+.footerRows {
+    gap: 40px;
+    display: flex;
+}
+
+footer ul li {
+    font-size: 15px;
+    font-weight: 450;
+    color: #0047BA;
+    margin-bottom: 10px;
+    list-style-type: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+footer ul li:hover {
+    cursor: pointer;
+    color: #0099d9;
+}
+
+.footer-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+.footer-social ul {
+    display: flex;
+    margin: 0;
+    padding: 30px 250px;
+    gap: 15px;
+}
+
+.social-img {
+    width: 30px;
+    cursor: pointer;
+}
+
+.footer-logo {
+    width: 140px;
+    padding: 0px 240px;
+}
+
+.footer-hr hr {
+    width: 100%;
+    border: none;
+    opacity: 0.6;
+    margin: 20px 0;
+    border-top: 1.6px dotted grey;
+}
+
+.footer-bottom {
+    padding: 0 10%;
+    font-size: 10px;
+    color: #0047BA;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
